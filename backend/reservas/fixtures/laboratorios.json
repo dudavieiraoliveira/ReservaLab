@@ -1,0 +1,22 @@
+[
+  {
+    "model": "reservas.laboratorio",
+    "pk": 1,
+    "fields": {"nome": "Laboratorio 101", "bloco": "A", "capacidade": 30}
+  },
+  {
+    "model": "reservas.laboratorio",
+    "pk": 2,
+    "fields": {"nome": "Laboratorio 102", "bloco": "A", "capacidade": 25}
+  },
+  {
+    "model": "reservas.laboratorio",
+    "pk": 3,
+    "fields": {"nome": "Laboratorio Redes", "bloco": "B", "capacidade": 20}
+  },
+  {
+    "model": "reservas.laboratorio",
+    "pk": 4,
+    "fields": {"nome": "Laboratorio Hardware", "bloco": "B", "capacidade": 18}
+  }
+]

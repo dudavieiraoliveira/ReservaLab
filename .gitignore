@@ -1,0 +1,11 @@
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*.zip
+*.rar
+backend/db.sqlite3
+frontend/.next/
+frontend/out/
+*.log
